@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workingSetManager>
+<workingSet editPageId="org.eclipse.jdt.internal.ui.DynamicSourcesWorkingSet" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1775555655831_0" label="Java Main Sources" name="Java Main Sources"/>
+<workingSet editPageId="org.eclipse.jdt.internal.ui.DynamicSourcesWorkingSet" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1775555655853_1" label="Java Test Sources" name="Java Test Sources"/>
+<workingSet editPageId="org.eclipse.ui.resourceWorkingSetPage" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1775582292046_3" label="delivery-agent-parent" name="delivery-agent-parent">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/enduser" type="4"/>
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/kafka_application" type="4"/>
+</workingSet>
+<workingSet aggregate="true" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1775555658306_2" label="Window Working Set" name="Aggregate for window 1775555658306"/>
+</workingSetManager>

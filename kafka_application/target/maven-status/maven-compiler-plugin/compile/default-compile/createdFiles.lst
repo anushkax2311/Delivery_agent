@@ -1,0 +1,15 @@
+com\deliveryagent\kafka\model\DeliveryLocation$DeliveryLocationBuilder.class
+com\deliveryagent\kafka\controller\DeliveryController.class
+com\deliveryagent\kafka\config\KafkaConfig.class
+com\deliveryagent\kafka\model\LocationUpdateRequest.class
+com\deliveryagent\kafka\producer\LocationProducer.class
+com\deliveryagent\kafka\model\DeliveryLocation.class
+com\deliveryagent\kafka\model\ApiResponse.class
+com\deliveryagent\kafka\repository\DeliveryLocationRepository.class
+com\deliveryagent\kafka\controller\GlobalExceptionHandler.class
+com\deliveryagent\kafka\model\LocationUpdateRequest$LocationUpdateRequestBuilder.class
+com\deliveryagent\kafka\KafkaApplication.class
+com\deliveryagent\kafka\config\KafkaTopics.class
+com\deliveryagent\kafka\service\LocationService.class
+com\deliveryagent\kafka\consumer\LocationConsumer.class
+com\deliveryagent\kafka\model\ApiResponse$ApiResponseBuilder.class
